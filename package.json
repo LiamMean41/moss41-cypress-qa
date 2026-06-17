@@ -1,0 +1,20 @@
+{
+  "name": "moss41-qa",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "cy:open": "node scripts/run-cypress.js open",
+    "test": "node scripts/run-cypress.js run",
+    "test:headed": "node scripts/run-cypress.js run --headed"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "axe-core": "^4.12.1",
+    "cypress": "^15.17.0",
+    "cypress-axe": "^1.7.0"
+  }
+}
